@@ -1,0 +1,12 @@
+name: repository dispatch event sample
+
+on:
+  repository_dispatch:
+    types: [hogehoge]
+
+jobs:
+  hoge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v1
+      - run: echo "called by hogehoge event"
